@@ -1,0 +1,79 @@
+{
+  "FILENAME": "all_code_context.txt",
+  "DEFAULT_PROFILE": "default",
+  "ALLOWED_DIRS": [],
+  "ALLOWED_FILES": [
+    ".gitignore", ".gitattributes", ".dockerignore", ".editorconfig",
+    "Dockerfile", "docker-compose.yml", "docker-compose.yaml",
+    "Makefile", "CMakeLists.txt", "app.manifest", "platformio.ini", "library.json"
+  ],
+  "ALLOWED_EXTENSIONS": [
+    ".cs", ".cpp", ".c", ".h", ".hpp", ".cc", ".cxx", ".java", ".py", ".ino", ".go", 
+    ".rb", ".php", ".js", ".ts", ".jsx", ".tsx", ".vue", ".svelte", ".html", ".css", 
+    ".scss", ".less", ".txt", ".md", ".json", ".xml", ".yaml", ".yml", ".toml", ".csv",
+    ".axaml", ".xaml", ".csproj", ".sln", ".slnx", ".resx", ".config", ".appconfig", ".razor", 
+    ".cshtml", ".props", ".targets", ".sh", ".bat", ".cmd", ".ps1", ".ini", ".env", 
+    ".properties", ".conf", ".cfg", ".sql", ".graphql", ".proto", ".rs",
+    ".kt", ".kts", ".swift", ".dart", ".fs", ".fsi", ".fsx", ".lua", ".zig"
+  ],
+  "IGNORE_DIRS": [
+    ".git", ".idea", ".vs", ".vscode", ".evc", "evc"
+  ],
+  "IGNORE_FILES": [
+    "secret.json", ".env.local"
+  ],
+  "IGNORE_EXTENSIONS": [
+    ".exe", ".dll", ".png", ".jpg", ".jpeg", ".gif", ".mp4", ".mp3", ".log", ".min.js", ".min.css"
+  ],
+  "PROFILES": {
+    "dotnet": {
+      "IGNORE_DIRS": ["bin", "obj", "packages", "lib"],
+      "ALLOWED_FILES": [
+        "Directory.Build.props", "Directory.Build.targets", "Directory.Packages.props",
+        "nuget.config", "global.json", "app.config"
+      ]
+    },
+    "razor": {
+      "IGNORE_DIRS": ["bin", "obj", "packages", "Migrations", "ScaffoldingReadMe", "lib"],
+      "ALLOWED_FILES": [
+        "Directory.Build.props", "Directory.Build.targets", "Directory.Packages.props",
+        "nuget.config", "global.json", "appsettings.json", "appsettings.Development.json",
+        "appsettings.Production.json", "launchSettings.json", "libman.json", "bundleconfig.json",
+        "_ViewImports.cshtml", "_ViewStart.cshtml", "_Layout.cshtml", "_Layout.cshtml.css", "_Imports.razor"
+      ]
+    },
+    "node": {
+      "IGNORE_DIRS": ["node_modules", "dist", "build", ".next", ".nuxt", ".output", ".turbo"],
+      "ALLOWED_FILES": [
+        "package.json", "package-lock.json", "tsconfig.json", "jsconfig.json",
+        ".npmrc", ".nvmrc", ".yarnrc", "yarn.lock", "pnpm-lock.yaml", "bun.lock"
+      ]
+    },
+    "python": {
+      "IGNORE_DIRS": ["__pycache__", "venv", ".venv", "env", ".mypy_cache", ".ruff_cache", ".pytest_cache"],
+      "ALLOWED_FILES": [
+        "requirements.txt", "Pipfile", "Pipfile.lock", "pyproject.toml",
+        "poetry.lock", "setup.py", "setup.cfg", "tox.ini"
+      ]
+    },
+    "java": {
+      "IGNORE_DIRS": ["target", "build", "out", ".gradle"],
+      "ALLOWED_FILES": [
+        "pom.xml", "build.gradle", "build.gradle.kts", "settings.gradle",
+        "settings.gradle.kts", "gradlew", "gradlew.bat"
+      ]
+    },
+    "go": {
+      "IGNORE_DIRS": ["vendor"],
+      "ALLOWED_FILES": [
+        "go.mod", "go.sum", "go.work", "go.work.sum"
+      ]
+    },
+    "rust": {
+      "IGNORE_DIRS": ["target"],
+      "ALLOWED_FILES": [
+        "Cargo.toml", "Cargo.lock"
+      ]
+    }
+  }
+}

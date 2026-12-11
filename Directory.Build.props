@@ -1,0 +1,10 @@
+<Project>
+  <PropertyGroup>
+    <Authors>xFORL</Authors>
+    <Company>xFORL</Company>
+    <Product>EzVibeCode.MCP</Product>
+    <Version>1.0.0</Version>
+    <Copyright>Copyright (c) 2026 xFORL</Copyright>
+    <Description>MCP-сервер для агрегации контекста исходного кода для LLM</Description>
+  </PropertyGroup>
+</Project>

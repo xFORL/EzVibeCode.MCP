@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/EzVibeCode.MCP/EzVibeCode.MCP.csproj" />
+  </Folder>
+</Solution>
